@@ -1,0 +1,9 @@
+{
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "sdk": "genlayer-js@2.0.0",
+  "address": "0xA123A2622f643124a41c2D06E9501aF7A8ac7252",
+  "transaction": "0x9a00172c048a9d3e5fd070eb932b9ad48f5b64013f667f9351ebb2e30d13b461",
+  "sourceSha256": "1844f0b4e654856a1bd6feb3a711315dde35166ab6989dd3ccb9224d9a894519",
+  "source": "contracts/loopproof.py"
+}

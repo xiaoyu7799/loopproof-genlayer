@@ -1,0 +1,16 @@
+{
+  "name": "loopproof",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "live": "node scripts/live.mjs",
+    "verify": "node scripts/verify.mjs",
+    "test": "python3 -m unittest discover -s tests",
+    "deploy": "node scripts/deploy.mjs",
+    "lint": "node scripts/lint-deployed.mjs"
+  },
+  "dependencies": {
+    "genlayer-js": "2.0.0"
+  }
+}
